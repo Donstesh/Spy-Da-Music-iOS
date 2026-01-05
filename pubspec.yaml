@@ -1,0 +1,88 @@
+name: spyda_music
+description: "Spy-da Music Streaming App."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.31+35
+
+environment:
+  sdk: ^3.9.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.7
+  google_fonts: ^6.1.0
+  get: ^4.6.5
+  cached_network_image: ^3.3.1
+  flutter_screenutil: ^5.9.3
+  flutter_launcher_icons: ^0.14.4
+  provider: ^6.1.5
+  connectivity_plus: ^7.0.0
+  http: ^1.1.0
+  dio: ^5.4.0
+  url_launcher: ^6.3.2
+  youtube_player_flutter: ^9.1.1
+  flutter_inappwebview: ^6.1.1+1
+  image_picker: ^1.1.2
+  logger: ^1.1.0
+  cupertino_icons: ^1.0.8
+  webview_flutter: ^4.13.0
+  flutter_stripe: ^11.5.0
+#  stripe_platform_interface: ^11.5.0
+  smooth_page_indicator: ^1.1.0
+  shared_preferences: ^2.2.2
+  intl: ^0.18.1
+  audio_session: ^0.1.15
+  flutter_local_notifications: ^19.4.0
+  flutter_local_notifications_platform_interface: ^9.1.0
+  device_info_plus: ^11.5.0
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.1
+  audio_service: ^0.18.18
+  rxdart: ^0.28.0
+  just_audio: ^0.10.5
+  flutter_secure_storage: ^9.2.4
+  share_plus: ^11.0.0
+  platform: ^3.1.6
+  flutter_spinkit: ^5.2.2
+  package_info_plus: ^8.3.1
+  flutter_prevent_screenshot: ^0.0.1+16
+  marquee: ^2.3.0
+  in_app_update: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^5.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # the material Icons class.
+  uses-material-design: true
+  assets:
+    - assets/icon/
+    - assets/images/onboarding1.jpg
+    - assets/images/onboarding2.jpg
+    - assets/images/onboarding3.jpg
+    - assets/images/onboarding4.jpg
+    - assets/images/splash.jpg
+    - assets/images/whatsapp.png
